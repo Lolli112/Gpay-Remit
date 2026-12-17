@@ -1,7 +1,6 @@
 package handlers
 
 import (
-	"github.com/Gpay-Remit/gpay-remit/lifecycle"
 	"context"
 	"database/sql"
 	"net/http"
@@ -11,6 +10,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/redis/go-redis/v9"
 	"github.com/Gpay-Remit/gpay-remit/config"
+	"github.com/Gpay-Remit/gpay-remit/lifecycle"
 	"github.com/Gpay-Remit/gpay-remit/metrics"
 	"gorm.io/gorm"
 )
